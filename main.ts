@@ -1,9 +1,10 @@
-/* The rigged-election excuse: a fair vote, one voter, a unanimous win. */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+/* Mouth-to-Mouth Cookie Rescue: a heroic rescue attempt, one line. */
 const line =
-  "I held a fair vote on who should eat the last cookie. I was the only voter. I won unanimously.";
-const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
-mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), line + "\n", "utf8");
+  "The cookie was choking, I gave it mouth-to-mouth, and tragically the patient did not survive my help.";
+
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+mkdirSync(outputDir, { recursive: true });
+writeFileSync(join(outputDir, "entry.txt"), line + "\n", "utf8");
